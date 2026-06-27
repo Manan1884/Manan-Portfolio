@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { RevealOnScroll } from "../RevealOnScroll";
 import emailjs from "emailjs-com";
 
@@ -38,6 +38,41 @@ export const Contact = () => {
             {" "}
             Get In Touch
           </h2>
+          
+          <div className="mb-8 text-center">
+            <p className="text-gray-300 mb-4">
+              <strong>Email:</strong> manan18doshi@gmail.com
+            </p>
+            <p className="text-gray-300 mb-4">
+              <strong>Phone:</strong> 9004317329
+            </p>
+            <p className="text-gray-300 mb-4">
+              <strong>LinkedIn:</strong>{" "}
+              <a
+                href="https://linkedin.com/in/manan-doshi-3607862b2"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-400 hover:text-blue-300 transition-colors"
+              >
+                linkedin.com/in/manan-doshi-3607862b2
+              </a>
+            </p>
+            <p className="text-gray-300 mb-4">
+              <strong>GitHub:</strong>{" "}
+              <a
+                href="https://github.com/Manan1884"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-400 hover:text-blue-300 transition-colors"
+              >
+                github.com/Manan1884
+              </a>
+            </p>
+            <p className="text-gray-300">
+              <strong>Location:</strong> A/08 Sai Darshan, SangitaWadi, Dombivli (East)
+            </p>
+          </div>
+
           <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="relative">
               <input
