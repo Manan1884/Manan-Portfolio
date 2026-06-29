@@ -3,7 +3,7 @@ import { RevealOnScroll } from "../RevealOnScroll";
 import emailjs from "emailjs-com";
 
 
-export const Contact = () => {
+export const Contact = ({ isDarkMode }) => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -40,35 +40,35 @@ export const Contact = () => {
           </h2>
           
           <div className="mb-8 text-center">
-            <p className="text-gray-300 mb-4">
+            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-4`}>
               <strong>Email:</strong> manan18doshi@gmail.com
             </p>
-            <p className="text-gray-300 mb-4">
+            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-4`}>
               <strong>Phone:</strong> 9004317329
             </p>
-            <p className="text-gray-300 mb-4">
+            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-4`}>
               <strong>LinkedIn:</strong>{" "}
               <a
                 href="https://linkedin.com/in/manan-doshi-3607862b2"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-400 hover:text-blue-300 transition-colors"
+                className={`${isDarkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-500'} transition-colors`}
               >
                 linkedin.com/in/manan-doshi-3607862b2
               </a>
             </p>
-            <p className="text-gray-300 mb-4">
+            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-4`}>
               <strong>GitHub:</strong>{" "}
               <a
                 href="https://github.com/Manan1884"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-400 hover:text-blue-300 transition-colors"
+                className={`${isDarkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-500'} transition-colors`}
               >
                 github.com/Manan1884
               </a>
             </p>
-            <p className="text-gray-300">
+            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'}`}>
               <strong>Location:</strong> A/08 Sai Darshan, SangitaWadi, Dombivli (East)
             </p>
           </div>
@@ -81,7 +81,11 @@ export const Contact = () => {
                 name="name"
                 required
                 value={formData.name}
-                className="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-white transition focus:outline-none focus:border-blue-500 focus:bg-blue-500/5"
+                className={`w-full rounded px-4 py-3 transition focus:outline-none focus:border-blue-500 ${
+                  isDarkMode 
+                    ? 'bg-white/5 border border-white/10 text-white focus:bg-blue-500/5' 
+                    : 'bg-white border border-gray-300 text-gray-900 focus:bg-blue-50'
+                }`}
                 placeholder="Name..."
                 onChange={(e) =>
                   setFormData({ ...formData, name: e.target.value })
@@ -96,7 +100,11 @@ export const Contact = () => {
                 name="email"
                 required
                 value={formData.email}
-                className="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-white transition focus:outline-none focus:border-blue-500 focus:bg-blue-500/5"
+                className={`w-full rounded px-4 py-3 transition focus:outline-none focus:border-blue-500 ${
+                  isDarkMode 
+                    ? 'bg-white/5 border border-white/10 text-white focus:bg-blue-500/5' 
+                    : 'bg-white border border-gray-300 text-gray-900 focus:bg-blue-50'
+                }`}
                 placeholder="example@gmail.com"
                 onChange={(e) =>
                   setFormData({ ...formData, email: e.target.value })
@@ -111,7 +119,11 @@ export const Contact = () => {
                 required
                 rows={5}
                 value={formData.message}
-                className="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-white transition focus:outline-none focus:border-blue-500 focus:bg-blue-500/5"
+                className={`w-full rounded px-4 py-3 transition focus:outline-none focus:border-blue-500 ${
+                  isDarkMode 
+                    ? 'bg-white/5 border border-white/10 text-white focus:bg-blue-500/5' 
+                    : 'bg-white border border-gray-300 text-gray-900 focus:bg-blue-50'
+                }`}
                 placeholder="Your Message..."
                 onChange={(e) =>
                   setFormData({ ...formData, message: e.target.value })

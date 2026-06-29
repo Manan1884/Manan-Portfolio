@@ -29,11 +29,11 @@ function App() {
       >
         <Navbar menuOpen={menuOpen} setMenuOpen={setMenuOpen} isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
         <MobileMenu menuOpen={menuOpen} setMenuOpen={setMenuOpen} isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
-        <Home />
-        <About />
-        <Projects />
-        <Contact />
-        <Footer />
+        <Home isDarkMode={isDarkMode} />
+        <About isDarkMode={isDarkMode} />
+        <Projects isDarkMode={isDarkMode} />
+        <Contact isDarkMode={isDarkMode} />
+        <Footer isDarkMode={isDarkMode} />
         <ScrollToTop />
       </div>
     </>
