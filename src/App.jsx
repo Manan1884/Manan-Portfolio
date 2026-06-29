@@ -14,6 +14,7 @@ import { ScrollToTop } from "./components/ScrollToTop";
 function App() {
   const [isLoaded, setIsLoaded] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [isDarkMode, setIsDarkMode] = useState(true);
 
   return (
     <>
@@ -21,10 +22,13 @@ function App() {
       <div
         className={`min-h-screen transition-opacity duration-700 ${
           isLoaded ? "opacity-100" : "opacity-0"
-        } bg-gradient-to-br from-black via-gray-900 to-black text-gray-100`}
+        } ${isDarkMode 
+          ? "bg-gradient-to-br from-black via-gray-900 to-black text-gray-100" 
+          : "bg-gradient-to-br from-gray-50 via-white to-gray-100 text-gray-900"
+        }`}
       >
-        <Navbar menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
-        <MobileMenu menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
+        <Navbar menuOpen={menuOpen} setMenuOpen={setMenuOpen} isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+        <MobileMenu menuOpen={menuOpen} setMenuOpen={setMenuOpen} isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
         <Home />
         <About />
         <Projects />
