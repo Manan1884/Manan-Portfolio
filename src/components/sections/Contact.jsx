@@ -20,7 +20,7 @@ export const Contact = ({ isDarkMode }) => {
       "GzTIiLa0Fh-2M4oos"
     )
     
-      .then((result) => {
+      .then(() => {
         alert("Message Sent!");
         setFormData({ name: "", email: "", message: "" });
       })
@@ -40,36 +40,14 @@ export const Contact = ({ isDarkMode }) => {
           </h2>
           
           <div className="mb-8 text-center">
-            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-4`}>
+            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-2`}>
               <strong>Email:</strong> manan18doshi@gmail.com
             </p>
-            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-4`}>
+            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-2`}>
               <strong>Phone:</strong> 9004317329
             </p>
-            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-4`}>
-              <strong>LinkedIn:</strong>{" "}
-              <a
-                href="https://linkedin.com/in/manan-doshi-3607862b2"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`${isDarkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-500'} transition-colors`}
-              >
-                linkedin.com/in/manan-doshi-3607862b2
-              </a>
-            </p>
-            <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'} mb-4`}>
-              <strong>GitHub:</strong>{" "}
-              <a
-                href="https://github.com/Manan1884"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`${isDarkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-500'} transition-colors`}
-              >
-                github.com/Manan1884
-              </a>
-            </p>
             <p className={`${isDarkMode ? 'text-gray-300' : 'text-gray-600'}`}>
-              <strong>Location:</strong> A/08 Sai Darshan, SangitaWadi, Dombivli (East)
+              <strong>Location:</strong> Dombivli East, Maharashtra, India
             </p>
           </div>
 

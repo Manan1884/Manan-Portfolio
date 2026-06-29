@@ -10,35 +10,35 @@ export const Projects = ({ isDarkMode }) => {
       description: "Comprehensive weather app with real-time weather information, 7-day forecasts, and severe weather alerts using Python, Flask, and MySQL.",
       technologies: ["Python", "Flask", "MySQL", "Requests", "JSON"],
       category: "Full-Stack",
-      link: "https://github.com/Manan1884"
+      link: "https://github.com/Manan1884/Weather-Prediction-App"
     },
     {
       title: "AI-Powered Fleet Management System",
       description: "Full-stack fleet management with AI-driven predictive analytics, real-time vehicle monitoring, and maintenance optimization.",
       technologies: ["Python", "FastAPI", "React", "MongoDB", "Scikit-learn", "Pandas"],
       category: "AI/ML",
-      link: "https://github.com/Manan1884"
+      link: "https://github.com/Manan1884/Fleet-Maintenance"
     },
     {
       title: "AI-Powered CRM System",
       description: "Full-stack CRM with AI-powered customer churn prediction, sales tracking, support ticket handling, and business analytics.",
       technologies: ["Python", "FastAPI", "React", "MongoDB", "Scikit-learn", "NumPy"],
       category: "AI/ML",
-      link: "https://github.com/Manan1884"
+      link: "https://github.com/Manan1884/CRM"
     },
     {
       title: "AI Feature Engineering Platform",
       description: "Automated data preprocessing, feature engineering, model training, hyperparameter optimization, and performance evaluation platform.",
       technologies: ["Python", "FastAPI", "React", "MongoDB", "Scikit-learn", "Pandas"],
       category: "AI/ML",
-      link: "https://github.com/Manan1884"
+      link: "https://github.com/Manan1884/feature-engineering-model-optimization"
     },
     {
       title: "AI-Powered Code Review Environment",
       description: "Automated pull request analysis using LLMs for identifying code quality issues, logical errors, and security vulnerabilities.",
       technologies: ["Next.js", "Node.js", "React", "MongoDB", "OpenAI GPT-4o", "TypeScript"],
       category: "AI/ML",
-      link: "https://github.com/Manan1884"
+      link: "https://github.com/Manan1884/code-review-env"
     }
   ];
 
